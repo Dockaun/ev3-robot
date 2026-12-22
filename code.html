@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Code it</title><link rel="stylesheet" href="style.css"></head><body><nav><a href="index.html">1. Press play</a><a href="build.html">2. Build</a><a href="plug.html">3. Plug in</a><a href="code.html" class=on>4. Code</a><a href="run.html">5. Run it</a></nav><main><h1>Code it</h1><p>Go to <a href="https://makecode.mindstorms.com" target="_blank" rel="noopener">https://makecode.mindstorms.com</a> and click <b>New Project</b>. Name it.</p>
+<p>Green blocks are in <b>Motors</b>. Pink blocks are in <b>Sensors</b>. <b>on start</b> and <b>forever</b> are in <b>Loops</b>.</p>
+<h2>Move</h2><p>Click <b>+</b> on the tank block to set rotations.</p><div class="code"><div class="b l">on start</div><div class="b  in">tank motors <b>B+C</b> <b>50</b>% <b>50</b>% for <b>2</b> <b>rotations</b></div></div>
+<p><b>Turn:</b> make one number -50 and change 2 to 0.5.</p>
+<h2>Touch sensor: drive until you bump</h2><div class="code"><div class="b l">on start</div><div class="b  in">tank motors <b>B+C</b> <b>50</b>% <b>50</b>%</div><div class="b s in">pause until <strong>touch</strong> <b>1</b> <b>pressed</b></div><div class="b  in">stop all motors</div></div>
+<h2>Ultrasonic sensor: stop before you hit</h2><div class="code"><div class="b l">on start</div><div class="b  in">tank motors <b>B+C</b> <b>50</b>% <b>50</b>%</div><div class="b s in">pause until <strong>ultrasonic</strong> <b>4</b> <b>object near</b></div><div class="b  in">stop all motors</div></div>
+<h2>Cargo lift: grab it</h2><p>Start with the lift up. Put something like this in front of the robot.</p><img src="img/cargo.jpg" alt="Object made from two sprockets and an axle">
+<div class="code"><div class="b l">on start</div><div class="b  in">tank motors <b>B+C</b> <b>30</b>% <b>30</b>%</div><div class="b s in">pause until <strong>ultrasonic</strong> <b>4</b> <b>object near</b></div><div class="b  in">stop all motors</div><div class="b  in">run <b>medium motor</b> <b>A</b> at <b>50</b>% for <b>130</b> <b>degrees</b></div></div>
+<p>Lift goes the wrong way? Change 50 to -50.<br>Grabs too early or too late? Move closer or change the 130.</p>
+<h2>Seen our old blocks?</h2><p>Our class guide used EV3 Classroom. MakeCode looks a little different.</p>
+<table><tr><th>Old guide</th><th>MakeCode</th></tr>
+<tr><td><img src="img/g-straight.jpg" alt="Old block: move straight for 1 rotation"></td><td><div class="b ">steer motors <b>B+C</b> turn ratio <b>0</b> speed <b>50</b>% <br>+ for <b>1</b> <b>rotations</b></div></td></tr>
+<tr><td><img src="img/g-speed.jpg" alt="Old block: move at 75 75 percent speed"></td><td><div class="b ">tank motors <b>B+C</b> <b>75</b>% <b>75</b>% <br>+ for <b>1</b> <b>rotations</b></div></td></tr></table>
+<p><b>Same:</b> blocks snap together, ports are A to D and 1 to 4, rotations and degrees.<br><b>Different:</b> block names, colors and where to find them.</p>
+<a class="next" href="run.html">Next: run it</a></main></body></html>
